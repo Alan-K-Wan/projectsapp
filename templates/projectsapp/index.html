@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'projectsapp/style.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="projects-container">
+    <div class="title-container">
+        <h1 class="title">Projects</h1>
+    </div>
+    <div class="projects">
+        <a href="{% url 'mylandingpage:index' %}"><div class="project" style="background-image: url('{% static 'projectsapp/project_1.png' %}');"><p>This website</p></div></a>
+        <a><div class="project" style="background-image: url('{% static 'projectsapp/project_2.png' %}');"><p>Round robin wrapper</p></div></a>
+    </div>
+</div>
+{% endblock %}
